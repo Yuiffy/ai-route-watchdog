@@ -1,0 +1,8 @@
+settings.json
+status.json
+status.tmp
+events.jsonl
+events.previous.jsonl
+watchdog.lock
+__pycache__/
+*.pyc

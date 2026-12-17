@@ -1,0 +1,42 @@
+{
+  "group": "🤖 AI 优选",
+  "interval_seconds": 30,
+  "node": "C:\\Program Files\\nodejs\\node.exe",
+  "curl": "C:\\Windows\\system32\\curl.exe",
+  "services": [
+    {
+      "name": "OpenAI",
+      "url": "https://auth.openai.com/.well-known/openid-configuration",
+      "expected": 200
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/robots.txt",
+      "expected": 200
+    },
+    {
+      "name": "Gemini",
+      "url": "https://ai.google.dev/robots.txt",
+      "expected": 200
+    },
+    {
+      "name": "OpenClaw",
+      "url": "https://openclaw.ai/robots.txt",
+      "expected": 200
+    },
+    {
+      "name": "Telegram",
+      "url": "https://web.telegram.org/",
+      "expected": 200
+    }
+  ],
+  "auto_relaunch": {
+    "enabled": true,
+    "executable": "C:\\Program Files\\Clash Verge\\clash-verge.exe",
+    "delay_seconds": 3,
+    "cooldown_seconds": 60,
+    "ready_timeout_seconds": 15,
+    "update_grace_seconds": 180,
+    "respect_manual_quit": true
+  }
+}
